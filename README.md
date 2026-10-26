@@ -9,19 +9,29 @@
 ## Tech Stack & Skills
 
 ### Data Engineering & Cloud
-* **Pipelines & Orchestration:** Snowflake, dbt, dlthub, Dagster
-* **Streaming:** Kafka
-* **Cloud & IaC:** Azure, Databricks, Terraform, Docker
+- **Pipelines & Orchestration:** Snowflake, dbt, dlthub, Dagster
+- **Streaming:** Kafka
+- **Cloud & IaC:** Azure, Databricks, Terraform, Docker
 
 ### Programming & Databases
-* **Languages:** Python (Pandas, FastAPI, Pydantic)
-* **Databases:** SQL (Postgres, DuckDB), Dimensional Data Modeling
-* **API:** Postman
+- **Languages:** Python (Pandas, FastAPI, Pydantic)
+- **Databases:** SQL (Postgres, DuckDB), Dimensional Data Modeling
+- **API:** Postman
 
 ### AI & DevOps
-* **AI/ML:** LLMs, RAG architecture (Vector DBs), MLflow
-* **CI/CD:** Git/GitHub Actions, Pytest
-* **Visualization:** PowerBI, Streamlit, Evidence
+- **AI/ML:** LLMs, RAG architecture (Vector DBs), MLflow
+- **CI/CD:** Git/GitHub Actions, Pytest
+- **Visualization:** PowerBI, Streamlit, Evidence
+
+---
+
+## ✈️ Featured Project: Swedavia Data Warehouse
+
+An end-to-end modern data warehouse pipeline processing and modeling aviation data from Swedavia. This collaborative project demonstrates full-stack data engineering—from data extraction and cloud data warehousing to containerized cloud deployment and visualization.
+
+🛠️ **Tech Stack:** Python, Snowflake, Docker, Azure Container Apps, Streamlit
+
+📂 **[View Repository](https://github.com/zmacken/lab_data_warehouse_group_3)**
 
 ---
 
@@ -36,8 +46,9 @@ A collaborative academic project where we engineered a data pipeline and built d
 **PowerBI Implementation:**
 Track Data: Interactive and dynamic KPIs/Bar chart.
 ![PowerBI Top Section](./F1-PowerBi-report-1.png)
+
 Tyre Data & Pit strategy.
 ![PowerBI Middle Section](./F1-PowerBi-report-2.png)
+
 Weather/Temperature Data.
 ![PowerBI Bottom Section](./F1-PowerBi-report-3.png)
-
