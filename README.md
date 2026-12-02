@@ -1,9 +1,6 @@
 # Hi, I'm Filip Farley 👋
 
 **Data Engineering student at STI focusing on modern data stacks, cloud, and AI.**
-
-🎓 **Currently looking for a 20-week Data Engineering internship (LIA) for Spring 2027.** Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/filip-farley-/)!
-
 ---
 
 ## Tech Stack & Skills
